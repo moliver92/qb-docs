@@ -46,6 +46,8 @@ description: A list of helpful links relevant to developing on FiveM!
 
 **Setting up a server:** [https://docs.fivem.net/docs/server-manual/setting-up-a-server/](https://docs.fivem.net/docs/server-manual/setting-up-a-server/)****
 
+**Hosted FiveM server (txAdmin preinstalled):** [https://zap-hosting.com/en/fivem-server-hosting](https://zap-hosting.com/en/fivem-server-hosting)
+
 **Server commands/variables:** [https://docs.fivem.net/docs/server-manual/server-commands/](https://docs.fivem.net/docs/server-manual/server-commands/)****
 
 **Introduction to resources:** [https://docs.fivem.net/docs/scripting-manual/introduction/introduction-to-resources/](https://docs.fivem.net/docs/scripting-manual/introduction/introduction-to-resources/)****
